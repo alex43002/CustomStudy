@@ -39,3 +39,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# SQLite database
+/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Test artifacts
+/coverage/
+/test-results/
+/playwright-report/
+/blob-report/
+/.playwright/
+
+# Logs
+/logs/
